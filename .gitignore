@@ -1,0 +1,18 @@
+# Virtual environments
+venv/
+ENV/
+
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+
+# Distribution / packaging
+*.egg-info/
+build/
+dist/
+
+# VS Code settings
+.vscode/
+
+# Logs
+*.log
